@@ -1,0 +1,162 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #dceefb, #f7f9fc);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  max-width: 900px;
+  width: 100%;
+  padding: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-header {
+  background: linear-gradient(135deg, #007bff, #00aaff);
+  color: white;
+  padding: 20px;
+}
+
+.card-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.card-body {
+  padding: 30px;
+}
+
+label {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #005b9f;
+}
+
+textarea.form-control {
+  resize: none;
+  border: 2px solid #e1e1e1;
+  border-radius: 10px;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+textarea.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+input.form-control {
+  border: 2px solid #e1e1e1;
+  border-radius: 10px;
+  padding: 8px 10px;
+  transition: all 0.3s ease;
+}
+
+input.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+  outline: none;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  border: none;
+  color: white;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(135deg, #0056b3, #004080);
+}
+
+.btn-outline-secondary {
+  border: 2px solid #6c757d;
+  color: #6c757d;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #6c757d;
+  color: white;
+}
+
+#resultado {
+  background-color: #f9fafb;
+  border: 2px dashed #d1e3f0;
+  border-radius: 10px;
+  min-height: 120px;
+  transition: all 0.3s ease;
+}
+
+#resultado:hover {
+  border-color: #007bff;
+}
+
+#resultado p {
+  color: #666;
+  font-style: italic;
+}
+
+mark {
+  background: #ffeb3b;
+  color: #000;
+  padding: 0 4px;
+  border-radius: 4px;
+  font-weight: bold;
+  animation: parpadeo 1.2s ease-in-out infinite alternate;
+}
+
+@keyframes parpadeo {
+  from {
+    background-color: #ffeb3b;
+  }
+  to {
+    background-color: #fff176;
+  }
+}
+
+.badge {
+  background: #007bff !important;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+
+hr {
+  border: none;
+  height: 2px;
+  background-color: #e9ecef;
+  margin: 20px 0;
+}
